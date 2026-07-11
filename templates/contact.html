@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+{# herencia de layout.html #}
+
+{% block content %}
+<div class="container mt-4">
+  <h2 class="mb-3">Contáctanos</h2>
+  <p>¿Tienes preguntas o quieres hacer un pedido? Escríbenos y te responderemos pronto.</p>
+  <form>
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre</label>
+      <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Correo electrónico</label>
+      <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com">
+    </div>
+    <div class="mb-3">
+      <label for="mensaje" class="form-label">Mensaje</label>
+      <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+    </div>
+    <button type="submit" class="btn btn-light">Enviar</button>
+  </form>
+</div>
+{% endblock %}

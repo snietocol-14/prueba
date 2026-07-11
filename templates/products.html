@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+{# herencia de layout.html #}
+
+{% block content %}
+<div class="container mt-4">
+  <h2 class="mb-3">Nuestros Productos</h2>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col">Producto</th>
+        <th scope="col">Precio individual</th>
+        <th scope="col">Sabores</th>
+        <th scope="col">Cantidad mínima para pedido</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Torta</td>
+        <td>$60.000</td>
+        <td>Chocolate, Vainilla, Red Velvet</td>
+        <td>1 unidad</td>
+      </tr>
+      <tr>
+        <td>Cupcake</td>
+        <td>$5.000</td>
+        <td>Chocolate, Vainilla, Fresa</td>
+        <td>6 unidades</td>
+      </tr>
+      <tr>
+        <td>Flan</td>
+        <td>$8.000</td>
+        <td>Tradicional, Coco, Café</td>
+        <td>2 unidades</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock %}
